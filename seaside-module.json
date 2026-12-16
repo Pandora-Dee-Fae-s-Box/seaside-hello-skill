@@ -1,0 +1,9 @@
+{
+  "seaside": 1,
+  "name": "hello-skill",
+  "kind": "skill",
+  "version": "0.1.0",
+  "description": "A tiny SEASIDE skill that greets the user by name.",
+  "needs": [],
+  "files": ["skills/hello-skill/SKILL.md"]
+}
